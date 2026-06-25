@@ -1,0 +1,8 @@
+name: Admin
+super: true
+id: 82d506d4-0e48-4029-9cf2-033dc2addbe2
+password_hash: $2y$12$QMwXYgAUG3fibRshzslLr.MwsvStc10Gh6QROWrPOmQsOY6mrLOQS
+preferences:
+  collections:
+    articles:
+      view: list
